@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../CSS/normalize.css" />
+    <link rel="stylesheet" href="../CSS/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Imperial+Script&display=swap"
+      rel="stylesheet"
+    />
+    <title>AngularJS</title>
+  </head>
+  <body>
+    <header class="header">
+      <a href="../index.html">
+        <img class="header__logo" src="../img/logo.png" alt="logo" />
+      </a>
+    </header>
+    <nav class="navegacion">
+      <a class="navegacion__enlace" href="../index.html">Tienda</a>
+      <a class="navegacion__enlace" href="../nosotros.html">Nosotros</a>
+    </nav>
+
+    <main class="contenedor">
+      <h1>AngularJS</h1>
+      <div class="camisa">
+        <img
+          class="camisa__imagen"
+          src="../img/2.jpg"
+          alt="imagen del producto"
+        />
+        <div class="camisa__contenido">
+          <p>
+            Phasellus vitae tincidunt felis, non viverra est. Cras a quam ac
+            ante consequat consequat. Interdum et malesuada fames ac ante ipsum
+            primis in faucibus. Curabitur dictum leo tellus, eu molestie ligula
+            tristique pharetra. Morbi vel porta purus.
+          </p>
+          <form class="formulario">
+            <select class="formulario__campo">
+              <option disabled selected>Talla</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <!-- <input
+                class="formulario__campo"
+                type="number"
+                placeholder="Cantidad"
+                min="1"
+              />
+              -->
+              <input
+                class="formulario__campo"
+                type="text"
+                minlength="1"
+                maxlength="1"
+                onkeypress="return isNumberKey(event)"
+              />
+              <script>
+                function isNumberKey(evt) {
+                  const code = evt.which ? evt.which : evt.keyCode;
+                  return code >= 48 && code <= 57; // Solo números
+                }
+              </script>
+
+              <input
+                class="formulario__submit"
+                type="submit"
+                value="Agregar al carrito"
+              />
+            </select>
+          </form>
+        </div>
+      </div>
+    </main>
+  </body>
+
+  <footer class="footer">
+    <p class="footer__texto">
+      Frontend Store - Todos los derechos reservados - Lee •••
+    </p>
+  </footer>
+</html>
