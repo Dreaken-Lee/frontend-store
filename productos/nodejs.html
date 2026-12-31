@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../CSS/normalize.css" />
-    <link rel="stylesheet" href="../CSS/style.css" />
+    <link rel="stylesheet" href="../css/normalize.css" />
+    <link rel="stylesheet" href="../css/style.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap"
       rel="stylesheet"
@@ -45,18 +45,18 @@
               <option>L</option>
               <option>XL</option>
               <input
-              class="formulario__campo"
-              type="text"
-              minlength="1"
-              maxlength="1"
-              onkeypress="return isNumberKey(event)"
-            />
-            <script>
-              function isNumberKey(evt) {
-                const code = evt.which ? evt.which : evt.keyCode;
-                return code >= 48 && code <= 57; // Solo números
-              }
-            </script>
+                class="formulario__campo"
+                type="text"
+                minlength="1"
+                maxlength="1"
+                onkeypress="return isNumberKey(event);"
+              />
+              <script>
+                function isNumberKey(evt) {
+                  const code = evt.which ? evt.which : evt.keyCode;
+                  return code >= 48 && code <= 57; // Solo números
+                }
+              </script>
             </select>
           </form>
         </div>
